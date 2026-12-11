@@ -1,9 +1,32 @@
 # Consumed by `make govulncheck` through scripts/check_govulncheck_waivers.py as
 # well as by osv-scanner, so both scanners share one waiver record.
-#
-# No waivers are currently recorded: everything `make govulncheck` used to
-# report is fixed by the shipped toolchain and modules (GO-2026-6859 by go1.27.4,
-# GO-2026-5932 by golang.org/x/crypto v0.59.0). Add an [[IgnoredVulns]] entry,
-# with `id`, `ignoreUntil` and `reason`, only for a fix that already exists
-# upstream but cannot be consumed here yet (see AGENTS.md -> Vulnerability
-# waivers).
+
+[[IgnoredVulns]]
+id = "GO-2026-7037"
+ignoreUntil = 2026-12-25
+reason = "Fixed upstream in Go 1.27.5. The Red Hat ubi10/go-toolset:1.27 builder still ships Go 1.27.4. Remove once podman run --rm registry.access.redhat.com/ubi10/go-toolset:1.27 go version reports Go 1.27.5 or later, then update go.mod and Containerfile and rerun make govulncheck."
+
+[[IgnoredVulns]]
+id = "GO-2026-7038"
+ignoreUntil = 2026-12-25
+reason = "Fixed upstream in Go 1.27.5. The Red Hat ubi10/go-toolset:1.27 builder still ships Go 1.27.4. Remove once podman run --rm registry.access.redhat.com/ubi10/go-toolset:1.27 go version reports Go 1.27.5 or later, then update go.mod and Containerfile and rerun make govulncheck."
+
+[[IgnoredVulns]]
+id = "GO-2026-7039"
+ignoreUntil = 2026-12-25
+reason = "Fixed upstream in Go 1.27.5. The Red Hat ubi10/go-toolset:1.27 builder still ships Go 1.27.4. Remove once podman run --rm registry.access.redhat.com/ubi10/go-toolset:1.27 go version reports Go 1.27.5 or later, then update go.mod and Containerfile and rerun make govulncheck."
+
+[[IgnoredVulns]]
+id = "GO-2026-7049"
+ignoreUntil = 2026-12-25
+reason = "Fixed upstream in Go 1.27.5. The Red Hat ubi10/go-toolset:1.27 builder still ships Go 1.27.4. Remove once podman run --rm registry.access.redhat.com/ubi10/go-toolset:1.27 go version reports Go 1.27.5 or later, then update go.mod and Containerfile and rerun make govulncheck."
+
+[[IgnoredVulns]]
+id = "GO-2026-7051"
+ignoreUntil = 2026-12-25
+reason = "Fixed upstream in Go 1.27.5. The Red Hat ubi10/go-toolset:1.27 builder still ships Go 1.27.4. Remove once podman run --rm registry.access.redhat.com/ubi10/go-toolset:1.27 go version reports Go 1.27.5 or later, then update go.mod and Containerfile and rerun make govulncheck."
+
+[[IgnoredVulns]]
+id = "GO-2026-7052"
+ignoreUntil = 2026-12-25
+reason = "Fixed upstream in Go 1.27.5. The Red Hat ubi10/go-toolset:1.27 builder still ships Go 1.27.4. Remove once podman run --rm registry.access.redhat.com/ubi10/go-toolset:1.27 go version reports Go 1.27.5 or later, then update go.mod and Containerfile and rerun make govulncheck."
